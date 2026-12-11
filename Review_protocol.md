@@ -40,11 +40,13 @@ The review follows Kitchenham's systematic literature review methodology, with t
 
 ### Information sources and search strategy
 
-ACM Digital Library, IEEE Xplore, ScienceDirect, and SpringerLink were used in the primary search. The database-specific Boolean expressions, search date, and raw exports are documented in `Search_documentation.md` and the four corresponding ZIP archives. Scopus was additionally used as a supplementary coverage check, not part of the primary 611-record count.
+ACM Digital Library, IEEE Xplore, ScienceDirect, and SpringerLink were used in the primary search. The database-specific Boolean expressions, search date, and raw exports are documented in `Search_documentation.md` and the four corresponding ZIP archives. Scopus was additionally used as a separate supplementary coverage check, not part of the primary 611-record count; no additional eligible studies were identified through this check. In addition to the database-search stream, reference checking and publication-family tracing were used to identify additional relevant publications, including studies not retrieved through the database searches and publications describing extensions, demonstrations, or applications of identified provenance systems. All additional publications were assessed using the same inclusion and exclusion criteria as database-search reports.
 
 ### Study selection
 
-The primary search yielded 611 records; four duplicates were removed, leaving 607 unique records. Title/metadata screening excluded 567 records and identified 40 reports for full-text assessment. Of these, 37 were eligible: one report was excluded for lacking eligible structured provenance and two were excluded as non-primary vision/position work. Publication-family tracing identified six further associated reports; the final corpus comprised 43 primary reports.
+The primary search yielded 611 records; four duplicates were removed, leaving 607 unique records. Title/metadata screening excluded 567 records, leaving 40 reports sought for retrieval. No reports were not retrieved, and all 40 were assessed for eligibility. The revised manuscript targets are five full-text exclusions and 35 eligible database-search reports, supplemented by eight eligible reports identified through reference checking and publication-family tracing, for a total of 43 primary reports.
+
+**Draft pending author verification:** These revised counts are manuscript targets, not independently verified screening outcomes. The previous exclusion breakdown documents one report lacking eligible structured provenance and two non-primary vision/position reports; it accounts for only three of the five target exclusions. Records ID 333 and ID 610 were previously awaiting full-text verification. Their final eligibility decisions and the reasons for the two remaining exclusions require confirmation; no reasons are assigned here. The identification routes for the eight additional reports also require verification before publication.
 
 ### Unit of analysis
 

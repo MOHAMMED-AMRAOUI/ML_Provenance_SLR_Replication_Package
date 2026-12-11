@@ -40,12 +40,16 @@ Records exported (before deduplication): **3**.
 - Duplicates removed: **4**.
 - Unique records screened: **607**.
 - Excluded at title/metadata stage: **567**.
+- Reports sought for retrieval: **40**.
+- Reports not retrieved: **0**.
 - Reports assessed at full text: **40**.
-- Full-text reports excluded: **3** (no eligible structured lineage: 1; non-primary vision/position: 2).
-- Eligible primary-search reports: **37**.
-- Additional eligible reports identified through publication-family tracing: **6**.
+- Full-text reports excluded: **5** (manuscript target; previously documented reasons cover only three reports: no eligible structured lineage: 1; non-primary vision/position: 2).
+- Eligible primary-search reports: **35** (manuscript target).
+- Additional eligible reports identified through reference checking and publication-family tracing: **8** (manuscript target; identification routes pending verification).
 - **Final corpus: 43 primary reports describing 29 system families.**
+
+**Draft pending author verification:** These revised counts are manuscript targets, not independently verified screening outcomes. The previous exclusion breakdown documents one report lacking eligible structured provenance and two non-primary vision/position reports; it accounts for only three of the five target exclusions. Records ID 333 and ID 610 were previously awaiting full-text verification. Their final eligibility decisions and the reasons for the two remaining exclusions require confirmation; no reasons are assigned here. The identification routes for the eight additional reports also require verification before publication.
 
 ## Supplementary coverage
 
-Scopus was used separately as a supplementary check; no additional eligible primary study was reported from this check. No Scopus export is supplied, and Scopus records are not part of the 611-record primary search stream. Publication-family tracing identified reports associated with already eligible systems; its six additions are counted separately from the primary database records.
+Scopus was used separately as a supplementary check; no additional eligible primary study was reported from this check. No Scopus export is supplied, and Scopus records are not part of the 611-record primary search stream. In addition to the database-search stream, reference checking and publication-family tracing were used to identify additional relevant publications, including studies not retrieved through the database searches and publications describing extensions, demonstrations, or applications of identified provenance systems. All additional publications were assessed using the same inclusion and exclusion criteria as database-search reports. Publications describing the same technical lineage were consolidated under one system family. The revised manuscript target of eight additional eligible reports is counted separately from the primary database records, pending verification of their identification routes.
